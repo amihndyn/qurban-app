@@ -1,0 +1,6 @@
+{
+  "name": "Qurban App",
+  "description": "A comprehensive, production-ready system for managing Qurban operations, including Mudhohi lists, Mustahiq distribution queue, Cow status tracking, committee (Panitia) rosters, financial reports, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
